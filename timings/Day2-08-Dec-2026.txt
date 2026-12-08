@@ -1,0 +1,18 @@
+## What i did Today
+- 1 hr - morning Revision
+- 4 hr - lec + practical❌
+- 1 hr - interview qn
+- 15 mn - communication
+- 45 mn  - coding practice
+- 2 hr - Evening class
+- 1.5 hr - whole day revision
+
+## What i will do Tommorow
+---Repeat the same ---
+
+
+
+
+New-Item -Path ".\coding-practice\Day2.md" -ItemType File
+
+New-Item -Path ".\timings\Day2-08-Dec-2026.txt" -ItemType File
